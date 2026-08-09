@@ -14,6 +14,8 @@ import { AiModule } from './ai/ai.module';
 import { VoiceModule } from './voice/voice.module';
 import { MCPModule } from './mcp/mcp.module';
 
+import { AppController } from './app.controller';
+
 @Module({
   imports: [
     ConfigModule.forRoot({
@@ -33,5 +35,6 @@ import { MCPModule } from './mcp/mcp.module';
     VoiceModule,
     MCPModule,
   ],
+  controllers: [AppController],
 })
 export class AppModule {}
